@@ -1,0 +1,17 @@
+"Aplikacija za evidenciju inspekcijskih poslova"
+1. Ko ce biti korisnici ove aplikacije? Hoce to biti samo inspektori i eventualno vlasnici nekog objekta(biznisa)?
+2. Koje vrste objekata treba da obuhvata ova aplikacija, odnosno hoce li se koristiti za evidenciju inspekcije npr. ugostiteljskih objekata, javnih ustanova itd.? Koje informacije o objektu treba da budu dostupne?
+3. Koji su kriteriji po kojima ce se vrsiti neka inspekcija? Da li se razlikuju za razlicite vrste objekata? Kako se razlikuju?
+4. Kada se evidentira inspekcija koji podaci su relevantni, odnosno koji se zapisuju?
+5. Da li se nekom objektu daje neka vrsta ocjene npr. 5.25/10 ili treba biti opcija da inspektor unese neku vrstu izvjestaja?
+6. Sta se treba dogoditi ako neki objekat ne ispuni kriterije po kojima se ocjenjuje?
+7. Da li svi ili neki podaci o obavljenoj inspekciji trebaju da budu javno dostupni? Ako neki onda koji?
+8. Da li informacije o inspektorima trebaju da budu javno dostupni? Koje su to informacije?
+9. Ko ce vrsiti unos podataka o objektu u sistem, inspektor, admin?
+10. Mozete li objasniti kako bi zeljeli da izgleda aplikacija, koje jezike da podrzava, koliko prozora da ima?
+11. Da li svaki korisnik treba da ima svoj racun? Ili samo inspektori, a svi ostali se uclane kao gost?
+12. Da li aplikacija treba da prati vrijeme kada je zadnji put obavljena inspekcija nad nekim objektom i ako je vrijeme za ponovnu inspekciju da li treba na neki nacin da podsjeti inspektore?
+13. Zelite li da se obavi neka statistika objekata po lokaciji, vrsti objekta itd.?
+14. Zelite da informacija o datumu nadolazece inspekcije bude javno dostupna?
+15. Ima li neka vazna funkcija ili opcija koju sam izostavio, a zeljeli bi da bude implementirana?
+
