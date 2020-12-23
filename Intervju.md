@@ -13,5 +13,6 @@
 12. Da li aplikacija treba da prati vrijeme kada je zadnji put obavljena inspekcija nad nekim objektom i ako je vrijeme za ponovnu inspekciju da li treba na neki nacin da podsjeti inspektore?
 13. Zelite li da se obavi neka statistika objekata po lokaciji, vrsti objekta itd.?
 14. Zelite da informacija o datumu nadolazece inspekcije bude javno dostupna?
-15. Ima li neka vazna funkcija ili opcija koju sam izostavio, a zeljeli bi da bude implementirana?
+15. Zelite li da aplikacija ima neku vrstu pretrage? Ako da, da li treba omoguciti pretragu samo za neke objekte ili i inspekore?
+16. Ima li neka vazna funkcija ili opcija koju sam izostavio, a zeljeli bi da bude implementirana?
 
